@@ -1,5 +1,5 @@
 # Töö eesmärk
-Veebileht on üles ehitutatud e-poena. Sirvida saab mitmete erinevate käekellade vahel ning tuleviku arenduste korral isegi omale osta omale soovitud käekell. 
+Töö eesmärk oli luua veebileht vabalt valitud teemal. See sai ka tehtud. Teemaks kujunes töö raames käekellade e-pood, kus võimalik näha kataloogi ja tulevaste arenduste juures ka osta soovitud kella. Samuti on välja toodud kontaktid ning esmapilgul tervitab külalisi mahlakas avaleht. 
 
 # Liikmed
 * **Joosep P**
