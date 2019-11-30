@@ -2,9 +2,9 @@
 Veebileht on üles ehitutatud e-poena. Sirvida saab mitmete erinevate käekellade vahel ning tuleviku arenduste korral isegi omale osta omale soovitud käekell. 
 
 # Liikmed
-## Joosep P
+* Joosep P
 Veebilehe üldise disaini loomine, struktuuri ülesehitus, projekti 
-## Henri S
+* Henri S
 Piltide ja muu meedia otsimine ja lehele lisamine, struktuuri ülesehitus, vahelehtede sisu loomine
 
 # Töö kokkuvõte
