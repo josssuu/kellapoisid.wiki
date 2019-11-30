@@ -3,9 +3,9 @@ Veebileht on üles ehitutatud e-poena. Sirvida saab mitmete erinevate käekellad
 
 # Liikmed
 ## Joosep P
-info
+Veebilehe üldise disaini loomine, struktuuri ülesehitus
 ## Henri S
-info
+Piltide ja muu meedia otsimine ja lehele lisamine, struktuuri ülesehitus
 # Töö kokkuvõte
 ### Joosep P
 info
