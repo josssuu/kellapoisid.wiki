@@ -3,7 +3,7 @@ Töö eesmärk oli luua veebileht vabalt valitud teemal. See sai ka tehtud. Teem
 
 # Arendusmeeskond
 Veebilehe arendasid välja Joosep Postov ja Henri Sellis. Tööülesanded jagunesid järgmiselt:
-* Joosep Postov - veebilehe üldise disaini loomine, ülemise valikuriba struktuuri ülesehitus, pealehe idee, struktuuri ja disaini teostus, projekti publitseerimine
+* Joosep Postov - veebilehe üldise disaini loomine, ülemise valikuriba struktuuri ülesehitus, pealehe idee ja struktuuri teostus ja disain, projekti publitseerimine
 
 * Henri Sellis - piltide ja muu meedia otsimine ja lehele lisamine, Kontakti ja E-poe vahelehtede struktuuri ja sisu loomine, pealehe täiendamine, Google Mapsi lisamine pealehele
 
