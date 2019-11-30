@@ -1,1 +1,1 @@
-Welcome to the cuddly-chainsaw wiki!
+Welcome to the Kellapoisid wiki!
